@@ -52,7 +52,7 @@ jobs:
           n=$(grep -c "<loc>" site/sitemap.xml)
           test "$(grep -c "<lastmod>$d</lastmod>" site/sitemap.xml)" -eq "$n"
           test "$n" -eq "$(find site -name index.html | wc -l)" || { echo "sitemap has $n pages"; exit 1; }
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - id: deployment
