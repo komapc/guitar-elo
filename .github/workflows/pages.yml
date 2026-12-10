@@ -36,7 +36,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0  # full history, for the sitemap's lastmod
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       # Pages caches every file for 10 minutes; a commit stamp keeps a fresh page from pairing with an old app.js.
       - name: Stamp asset URLs with the commit
         run: |
